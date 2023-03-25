@@ -1,4 +1,4 @@
-Welcome to the Laravel-Crod!
+## Welcome to the Laravel-Crod!
 
 Laravel Crod is a package for implementing CRUD faster and easier. <br>
 You can create controllers, models, migrations, services, repositories, views and requests quickly. <br>
